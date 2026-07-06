@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-14T12:51:59 IST" name="Open Cart Regression Suite" finished-at="2026-05-14T12:52:14 IST" duration-ms="14081">
+    <groups>
+    </groups>
+    <test started-at="2026-05-14T12:51:59 IST" name="OpenCart Home Page Test" finished-at="2026-05-14T12:52:09 IST" duration-ms="9983">
+      <class name="com.qa.opencart.tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:51:59 IST" name="setup" finished-at="2026-05-14T12:52:08 IST" duration-ms="8453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="homePageTitleTest()[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:08 IST" name="homePageTitleTest" finished-at="2026-05-14T12:52:08 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleTest -->
+        <test-method signature="homePageUrlTest()[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:08 IST" name="homePageUrlTest" finished-at="2026-05-14T12:52:08 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageUrlTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:08 IST" name="searchTest" data-provider="getProductData" finished-at="2026-05-14T12:52:08 IST" duration-ms="381" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Macbook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:08 IST" name="searchTest" data-provider="getProductData" finished-at="2026-05-14T12:52:09 IST" duration-ms="441" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iMac]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:09 IST" name="searchTest" data-provider="getProductData" finished-at="2026-05-14T12:52:09 IST" duration-ms="344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Samsung]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.HomePageTest@73a1e9a9]" started-at="2026-05-14T12:52:09 IST" name="tearDown" finished-at="2026-05-14T12:52:09 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.opencart.tests.HomePageTest -->
+    </test> <!-- OpenCart Home Page Test -->
+    <test started-at="2026-05-14T12:52:09 IST" name="OpenCart Login Page Test" finished-at="2026-05-14T12:52:14 IST" duration-ms="4066">
+      <class name="com.qa.opencart.tests.LoginPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:10 IST" name="setup" finished-at="2026-05-14T12:52:12 IST" duration-ms="2784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="loginPageSetup()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:12 IST" name="loginPageSetup" finished-at="2026-05-14T12:52:13 IST" depends-on-methods="com.qa.opencart.base.BaseTest.setup" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageSetup -->
+        <test-method signature="loginPageNavigationTest()[pri:1, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:13 IST" name="loginPageNavigationTest" finished-at="2026-05-14T12:52:13 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageNavigationTest -->
+        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:13 IST" name="forgotPwdLinkExistTest" finished-at="2026-05-14T12:52:13 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPwdLinkExistTest -->
+        <test-method signature="appLoginTest()[pri:3, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:13 IST" name="appLoginTest" finished-at="2026-05-14T12:52:13 IST" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4d1c00d0]" started-at="2026-05-14T12:52:13 IST" name="tearDown" finished-at="2026-05-14T12:52:14 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
+    </test> <!-- OpenCart Login Page Test -->
+  </suite> <!-- Open Cart Regression Suite -->
+</testng-results>
